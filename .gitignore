@@ -1,0 +1,20 @@
+.venv/
+.venv-sep/
+third_party/
+models/
+output/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.env
+# never commit songs or voices
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aiff
+*.ogg
+*.npy
+*.ckpt
+*.pth

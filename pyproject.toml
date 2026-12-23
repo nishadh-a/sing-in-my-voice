@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sing-in-my-voice"
+version = "0.1.0"
+description = "Replace the lead vocal of a song with your own voice. Local, one command, resumable."
+requires-python = ">=3.11,<3.12"
+license = { text = "GPL-3.0-or-later" }
+dependencies = ["numpy", "scipy", "soundfile", "librosa", "resemblyzer", "scikit-learn"]
+
+[project.scripts]
+singvoice = "singvoice.cli:main"
+
+[tool.setuptools]
+packages = ["singvoice"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
